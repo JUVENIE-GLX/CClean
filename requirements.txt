@@ -1,0 +1,7 @@
+customtkinter>=5.2.2
+matplotlib>=3.10.0
+psutil>=7.2.0
+pyinstaller>=6.0.0
+send2trash>=2.1.0
+Pillow>=12.0.0
+kiwisolver>=1.5.0
